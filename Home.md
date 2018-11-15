@@ -1,7 +1,7 @@
 Welcome to the adlGame wiki!
 
 
-[TODO](TODO)
+[TODO](../../projects/1)
 
 [RoadMap](RoadMap)
 
