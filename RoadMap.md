@@ -11,28 +11,54 @@
 ## Versions & Features
 
 * **adlGame-v0.1.0**
-  * Cores of GameObjects(Classification)
-  * Useable editor
-  * Basic Tool usage
   * Cores of General Strategy Games Controlling
+    * Select, Interact
+  * Cores of GameObjects
+    * Human, Construction, Resource
+  * Useable Editor
+    * GameObject Managements
+  * Basic Tool Usage
+    * Game Engine Compatibility
+
+* **adlGame-v0.2.0**
+  * Basic GUI Design
+    * Game HUD Interactions
 
 * **adlGame-v0.3.0**
-  * Basic art importation
-  * Controllable Classification
+  * GameObject Improvement
+    * Defining Specific GameObjects (Resource -> Food) 
+  * Cores of Experience System
+    * People Gain Experience From Their Work.
+
+* **adlGame-v0.4.0**
+  * Basic Assets Import
+    * Add Some Models
 
 * **adlGame-v0.5.0** _(Playable Core-CoreGame Version)_
-  * Playable basic GUI
-  * Playable basic Classification
+  * GUI Improvement
+    * UI, UX Improvement
+
+* **adlGame-v0.6.0**
+  * Statesman Abilities
+    * Tax, Festival, Celebration, Tree Planting Event etc.
+  * Tag System
+    * Additional Specification for Humans(King of Forests -> ~= +20 Wood)
+
+* **adlGame-v0.7.0**
+
 
 * **adlGame-v0.8.0**
-  * GUI Improvements
-  * Stable playable classification
-  * Giant art importation and improvement
+  * More Assets and Unobtrusive Details
+    * Grass, Lamp etc.
+  * HUD Improvements
+    * Individual(Person) Stats Display
+
+* **adlGame-v0.9.0**
+
 
 * **adlGame-v1.0.0** _(Playable-Stable Version)_
-  * Player friendly GUI(Improved UX)
-  * Multiplatform Compiled Game Release
-  * No(or less) Bug
-  * Improved Gameplay and Gamification
+  * Player Friendly HUD and UX
+  * Multiplatform Game Release
+  * Gameplay and Gamification Improvement
 
 ***
