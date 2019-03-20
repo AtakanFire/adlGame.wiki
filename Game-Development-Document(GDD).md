@@ -1,7 +1,7 @@
 # Game Development Document(GDD)
 
 <details open>
-<summary>Title Page</summary>
+<summary>Game Title</summary>
 
 ---
 1. Game Name
@@ -15,33 +15,11 @@
 
 ---
 1. Game Concept
-   * sad
+   * Strategy game in which every individual's experience and knowledge is managed and the creation of a sustainable environment is aimed.
 2. Genre
+   * 3D(Low Poly), Real-Time Strategy(RTS)
 3. Target Audience
-4. Game Flow Summary
-5. Look and Feel
-</details>
-
----
-
-<details open>
-<summary>Gameplay and  Mechanics</summary>
-
----
-1. Gameplay
-   1. Game Progression
-   2. Mission/challenge Structure
-   3. Puzzle Structure
-   4. Objectives
-   5. Play Flow
-2. Mechanics
-   1. Physics
-   2. Movement in the game
-   3. Objects 
-   4. Actions
-   5. Combat 
-   5. Combat 
-   5. Combat 
+   * 16-70 age range who likes to manage the community and the economy.
 </details>
 
 ---
