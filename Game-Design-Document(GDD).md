@@ -1,4 +1,4 @@
-# Game Development Document(GDD)
+# Game Design Document(GDD)
 
 <details open>
 <summary>Game Title</summary>
