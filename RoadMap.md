@@ -1,6 +1,6 @@
 # RoadMap
 
-> **Current Version**: _adlGame-v0.0.1_
+> **Current Version**: _adlGame-v0.1.1_
 
 `adlGame is CodeName.`
 
@@ -10,7 +10,7 @@
 
 ## Versions & Features
 
-* **adlGame-v0.1.0**
+* **adlGame-v0.1.0** ✓ 
   * Cores of General Strategy Games Controlling
     * Select, Interact
   * Cores of GameObjects
