@@ -4,7 +4,7 @@
 
 `adlGame is CodeName.`
 
-[TODO](../../projects/1)
+[TODO](../projects/1)
 
 ***
 
