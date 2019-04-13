@@ -21,18 +21,18 @@
 * **adlGame-v0.2.0**
   * Basic GUI Design
     * Game HUD Interactions
-  * Useable Editor
-    * GameObject Managements
+  * ~~Useable Editor~~
+    * ~~GameObject Managements~~
 
 * **adlGame-v0.3.0**
-  * GameObject Improvement
-    * Defining Specific GameObjects (Resource -> Food) 
-  * Cores of Experience System
-    * People Gain Experience From Their Work.
-
-* **adlGame-v0.4.0**
   * Basic Assets Import
     * Add Some Models
+  * GameObject Improvement
+    * Defining Specific GameObjects (Resource -> Food) 
+
+* **adlGame-v0.4.0**
+  * Cores of Experience System
+    * People Gain Experience From Their Work.
 
 * **adlGame-v0.5.0** _(Playable Core-CoreGame Version)_
   * GUI Improvement
