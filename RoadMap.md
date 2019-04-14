@@ -18,7 +18,7 @@
   * Basic Tool Usage
     * Game Engine Compatibility
 
-* **adlGame-v0.2.0**
+* **adlGame-v0.2.0** ✓
   * Basic GUI Design
     * Game HUD Interactions
   * ~~Useable Editor~~
