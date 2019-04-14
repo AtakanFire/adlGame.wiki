@@ -1,6 +1,6 @@
 # RoadMap
 
-> **Current Version**: _adlGame-v0.1.1_
+> **Current Version**: _adlGame-v0.2.1_
 
 `adlGame is CodeName.`
 
