@@ -1,6 +1,6 @@
 # RoadMap
 
-> **Current Version**: _adlGame-v0.3.1_
+> **Current Version**: _adlGame-v0.3.6_
 
 `adlGame is CodeName.`
 
@@ -47,9 +47,9 @@
 
 * **adlGame-v0.7.0**
   * Environmental Factors
-    * Impact of Seasons  
-  * ~Probability System
-    * Chance (Probability of Dying) 
+    * Habitable Nature (Reconstruction of Resources) 
+  * ~~Probability System~~
+    * ~~Chance (Probability of Dying)~~ 
 
 * **adlGame-v0.8.0**
   * More Assets and Unobtrusive Details
