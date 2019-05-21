@@ -1,6 +1,6 @@
 # RoadMap
 
-> **Current Version**: _adlGame-v0.3.6_
+> **Current Version**: _adlGame-v0.4.4_
 
 `adlGame is CodeName.`
 
@@ -30,14 +30,14 @@
   * GameObject Improvement
     * Defining Specific GameObjects (Resource -> Food) 
 
-* **adlGame-v0.4.0**
+* **adlGame-v0.4.0** ✓
   * Cores of Experience System
     * People Gain Experience From Their Work.
 
-* **adlGame-v0.5.0** _(Playable Core-CoreGame Version)_
+* **adlGame-v0.5.0** _(Playable Core-CoreGame Version)_ 
   * GUI Improvement
     * UI, UX Improvement
-  * ~Pre-Release
+  * ~~Pre-Release~~
 
 * **adlGame-v0.6.0**
   * Statesman Abilities
