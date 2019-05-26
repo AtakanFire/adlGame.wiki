@@ -19,7 +19,7 @@
 2. Genre
    * 3D(Low Poly), Real-Time Strategy(RTS)
 3. Target Audience
-   * 16-70 age range who likes to manage the community and the economy.
+   * 18-70 age range who likes to manage the community and the economy.
 </details>
 
 ---
